@@ -1,27 +1,34 @@
 Concept  
 .......
-A hand attachment that can control varies technologies.
+
+A hand attachment that can control the fade of LEDs with flex sensors
 
 
 Who is this for?   
 ................
-This is for people who want a new way to use there technology.
+
+This is for people who want a cool glove that can control LEDs and people who want to find new ways to use sensors and LEDs
 
 What is it for?  
 ...............
-This is to help people control everything with one controller
+
+This is a cool project that can be used for many different things like music videos, performances, etc
 
 When will it be used?  
 .....................
+
 It will be used for different technologies that can support remote control
 
 Why does it need to exist?  
 ..........................
-This needs to exist because no one like to lose there remote and no one like to have a dozen remotes for different things
+
+This is just something that can be fashionable or technical depending on the user
 
 Where will it be used?  
 ......................
-This can be used anywhere as long as you have an item that can be connected
+
+This can be used anywhere depending on the user
 How does it work?  
 .................
-The hand attachment will connect to other devices via bluetooth 
+
+The flex sensors inside with track the movement of your hand and based on that the LEDs with fade in or out

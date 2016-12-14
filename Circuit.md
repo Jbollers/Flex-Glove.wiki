@@ -1,1 +1,1 @@
-![](https://github.com/Jbollers/Flex-Glove/blob/master/thumbnail20161031-30036-1m6yy4o.png)
+![](https://github.com/Jbollers/Flex-Glove/blob/master/thumbnail20161214-14838-hhd37g.png)

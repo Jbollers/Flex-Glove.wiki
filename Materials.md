@@ -1,6 +1,6 @@
 **Materials**
-* Arduino micro
+* Arduino uno or any other
 * 4 Flex sensors
-* 8 LEDs
-* 10 10k resistors
-* 16 or more wires
+* 4 LEDs
+* 4 10k resistors
+* 20 wires
